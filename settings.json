@@ -25,6 +25,7 @@
       }
     ]
   },
+  "feedbackDrafts": "off",
   "effortLevel": "high",
   "modelSettings": {
     "claude-fable-5-1": {
@@ -38,6 +39,5 @@
   "skipWorkflowUsageWarning": true,
   "theme": "auto",
   "autoCompactEnabled": true,
-  "agentPushNotifEnabled": true,
-  "feedbackDrafts": "off"
+  "agentPushNotifEnabled": true
 }

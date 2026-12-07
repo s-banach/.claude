@@ -11,9 +11,7 @@
 !bin/run-check
 
 !agents/
-!agents/implementation-reviewer.md
-!agents/premise-reviewer.md
-!agents/simplicity-reviewer.md
+!agents/code-reviewer.md
 
 !hooks/
 !hooks/hook_testing.py
